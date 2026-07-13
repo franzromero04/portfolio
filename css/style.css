@@ -1,4 +1,7 @@
-/* Global Styles */
+/* ===========================
+   Global Styles
+=========================== */
+
 * {
     margin: 0;
     padding: 0;
@@ -6,35 +9,54 @@
 }
 
 body {
-    font-family: 'Poppins', sans-serif;
+    font-family: "Poppins", sans-serif;
     background: #f8f9fa;
     color: #333;
 }
 
-/* Navbar */
+/* ===========================
+   Navbar
+=========================== */
+
 .navbar {
     position: relative;
 }
 
 .navbar-collapse {
-    position: absolute;
-    top: 100%;
-    left: 0;
-    right: 0;
     background: #212529;
-    z-index: 999;
     padding: 10px 20px;
 }
 
+.navbar-nav {
+    margin-left: auto;
+}
+
+@media (max-width: 991px) {
+
+    .navbar-collapse {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        z-index: 999;
+    }
+
+}
+
 @media (min-width: 992px) {
+
     .navbar-collapse {
         position: static;
         background: transparent;
         padding: 0;
     }
+
 }
 
-/* Hero Section */
+/* ===========================
+   Hero Section
+=========================== */
+
 .hero {
     min-height: 100vh;
     background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
@@ -42,43 +64,27 @@ body {
     padding: 40px 20px;
 }
 
-/* Profile */
+/* ===========================
+   Profile Picture
+=========================== */
+
 .profile-pic {
     width: 180px;
     height: 180px;
     border-radius: 50%;
     object-fit: cover;
     border: 5px solid #e94560;
-    box-shadow: 0 0 30px rgba(233, 69, 96, 0.4);
+    box-shadow: 0 0 30px rgba(233, 69, 96, .4);
 }
 
 .highlight {
     color: #e94560;
 }
 
-@media (max-width: 768px) {
-    .profile-pic {
-        width: 130px;
-        height: 130px;
-    }
+/* ===========================
+   About Section
+=========================== */
 
-    h1 {
-        font-size: 1.8rem;
-    }
-}
-
-@media (max-width: 320px) {
-    .profile-pic {
-        width: 100px;
-        height: 100px;
-    }
-
-    h1 {
-        font-size: 1.4rem;
-    }
-}
-
-/* About */
 .about-section {
     min-height: 100vh;
     padding-top: 60px;
@@ -96,13 +102,13 @@ body {
     border-radius: 50%;
     object-fit: cover;
     border: 5px solid #e94560;
-    box-shadow: 0 0 30px rgba(233, 69, 96, 0.3);
+    box-shadow: 0 0 30px rgba(233, 69, 96, .3);
 }
 
 .about-card {
     background: white;
     border-radius: 15px;
-    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, .08);
     line-height: 1.8;
 }
 
@@ -110,25 +116,10 @@ body {
     color: #555;
 }
 
-@media (max-width: 768px) {
-    .about-pic {
-        width: 160px;
-        height: 160px;
-    }
+/* ===========================
+   Tech Stack
+=========================== */
 
-    .section-title {
-        font-size: 1.8rem;
-    }
-}
-
-@media (max-width: 320px) {
-    .about-pic {
-        width: 120px;
-        height: 120px;
-    }
-}
-
-/* Tech Stack */
 .techstack-section {
     min-height: 100vh;
     padding-top: 60px;
@@ -137,8 +128,8 @@ body {
 .tech-card {
     background: white;
     border-radius: 12px;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
-    transition: 0.3s;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, .08);
+    transition: .3s;
     height: 100%;
 }
 
@@ -154,28 +145,52 @@ body {
 }
 
 .tech-card p {
-    font-size: 0.85rem;
+    font-size: .9rem;
     font-weight: 600;
     margin: 0;
 }
 
-/* Certifications */
+/* ===========================
+   Certifications
+=========================== */
+
 .cert-section {
     min-height: 100vh;
     padding-top: 60px;
 }
 
-.no-cert-card {
-    background: white;
-    border-radius: 15px;
-    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+.card img {
+    border-radius: 10px 10px 0 0;
 }
 
-.no-cert-icon {
-    font-size: 4rem;
+/* ===========================
+   Responsive
+=========================== */
+
+@media (max-width: 768px) {
+
+    .profile-pic,
+    .about-pic {
+        width: 150px;
+        height: 150px;
+    }
+
+    .section-title {
+        font-size: 2rem;
+    }
+
 }
 
-.no-cert-card h4 {
-    font-weight: 700;
-    color: #1a1a2e;
+@media (max-width: 576px) {
+
+    .profile-pic,
+    .about-pic {
+        width: 120px;
+        height: 120px;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+    }
+
 }

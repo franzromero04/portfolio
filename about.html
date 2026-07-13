@@ -4,19 +4,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>About | Franz Romero</title>
 
+    <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
 
+    <!-- Google Font -->
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
         rel="stylesheet">
 
+    <!-- Custom CSS -->
     <link rel="stylesheet" href="css/style.css">
+
 </head>
 
 <body>
 
-    <!-- Navbar -->
+    <!-- = NAVIGATION BAR = -->
+
     <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
 
         <div class="container">
@@ -28,7 +34,10 @@
             <button class="navbar-toggler"
                 type="button"
                 data-bs-toggle="collapse"
-                data-bs-target="#navMenu">
+                data-bs-target="#navMenu"
+                aria-controls="navMenu"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
 
                 <span class="navbar-toggler-icon"></span>
 
@@ -36,10 +45,9 @@
 
         </div>
 
-        <!-- Navbar Links Outside Container -->
-        <div class="collapse navbar-collapse" id="navMenu">
+        <div class="collapse navbar-collapse bg-dark" id="navMenu">
 
-            <ul class="navbar-nav ms-auto pe-4">
+            <ul class="navbar-nav ms-auto pe-lg-4">
 
                 <li class="nav-item">
                     <a class="nav-link" href="index.html">
@@ -55,7 +63,7 @@
 
                 <li class="nav-item">
                     <a class="nav-link" href="tech-stack.html">
-                        Tech-Stack
+                        Tech Stack
                     </a>
                 </li>
 
@@ -71,60 +79,68 @@
 
     </nav>
 
-    <!-- About Section -->
+    <!-- = ABOUT SECTION = -->
+
     <section class="about-section py-5">
 
         <div class="container">
 
             <h2 class="section-title text-center mb-5">
+
                 About <span class="highlight">Me</span>
+
             </h2>
 
             <div class="row align-items-center">
 
+                <!-- Profile Picture -->
+
                 <div class="col-md-4 text-center mb-4 mb-md-0">
 
-                    <img
-                        src="images/profile.jpg"
+                    <img src="images/profile.jpg"
                         alt="Profile"
-                        class="about-pic"
-                    >
+                        class="about-pic">
 
                 </div>
+
+                <!-- About Information -->
 
                 <div class="col-md-8">
 
                     <div class="about-card p-4">
 
                         <h3 class="mb-3">
+
                             Who I Am
+
                         </h3>
 
                         <p>
-                            I am Franz Romero, a Bachelor of Science in Information Technology
-                            (BSIT) student with a strong interest in web development,
-                            programming, and modern technologies. I enjoy creating responsive
-                            websites and continuously improving my skills in HTML, CSS,
-                            JavaScript, Java, and other programming languages.
-                        </p>
 
-                        <p>
-                            I am also interested in learning about system development,
-                            database management, and UI/UX design. I enjoy solving problems,
-                            exploring new technologies, and building projects that can improve
-                            user experience and productivity.
+                            I am Franz Romero, an Information Technology student with a strong interest in web development,
+                            software development, and programming. Throughout my academic journey, I have gained knowledge
+                            and experience in developing websites and applications using HTML, CSS, JavaScript, Java,
+                            C, C++, and Kotlin. I enjoy solving programming problems, creating responsive websites,
+                            and continuously learning new technologies to improve my technical skills. My goal is to
+                            become a competent IT professional who develops reliable, user-friendly, and innovative
+                            software solutions.
+
                         </p>
 
                         <h3 class="mt-4 mb-3">
+
                             My Aspirations
+
                         </h3>
 
                         <p>
-                            My goal is to become a skilled IT professional and web developer
-                            who can contribute to innovative projects and modern digital
-                            solutions. After graduating, I hope to gain professional
-                            experience in the IT industry while continuously learning new
-                            technologies and improving my technical and problem-solving skills.
+
+                            After graduating, I plan to begin my career in the Information Technology industry as a
+                            software or web developer. I aim to gain valuable industry experience, expand my knowledge
+                            of modern technologies, earn professional certifications, and continue developing systems
+                            that provide practical solutions to real-world problems while continuously improving my
+                            programming, analytical, and problem-solving skills.
+
                         </p>
 
                     </div>
@@ -137,7 +153,8 @@
 
     </section>
 
-    <!-- Bootstrap JS -->
+    <!-- Bootstrap JavaScript -->
+
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
